@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Ball', 'Goalkeeper', 'Referee', 'player']
+
+roboflow:
+  workspace: goncalo-brito
+  project: dataset-segmentado
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/goncalo-brito/dataset-segmentado/dataset/1
